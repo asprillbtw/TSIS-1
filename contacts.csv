@@ -1,0 +1,7 @@
+first_name,last_name,email,birthday,group,phone,phone_type
+Alice,Smith,alice@gmail.com,1990-03-15,Friend,+1-555-0101,mobile
+Alice,Smith,alice@gmail.com,1990-03-15,Friend,+1-555-0102,home
+Bob,Johnson,bob@work.com,1985-07-22,Work,+1-555-0201,work
+Carol,Williams,carol@gmail.com,1992-11-30,Family,+1-555-0301,mobile
+David,Brown,,1988-05-10,Other,+1-555-0401,home
+Eve,Davis,eve@yahoo.com,1995-01-25,Friend,+1-555-0501,mobile
